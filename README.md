@@ -5,9 +5,7 @@
 
 ### Hey, I'm Raj <img src="./assets/wave.gif" alt="Waving hand" width="34" align="middle">
 
-Software engineer. I build client software: browsers, desktop and web apps, developer tools, and lately AI coding agents. This page is the code; the longer stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
-
-**Now:** Software Engineer at [Abacus.AI](https://abacus.ai) · **Before:** Founding Engineer at Portal, Chromium engineer at Santa Browser
+I build software from the engine up: browsers, runtimes, compilers, and dev tools, plus the interfaces on top. This page is the code; the stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
 
 ### Work
 
