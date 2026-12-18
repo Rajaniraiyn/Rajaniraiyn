@@ -5,7 +5,7 @@
 
 ### Hey, I'm Raj <img src="./assets/wave.gif" alt="Waving hand" width="34" align="middle">
 
-Mostly TypeScript and Rust. I work on web frameworks and build tooling, browsers and desktop apps, runtimes and compilers, and agent harnesses with the evals around them. This page is the code; the longer stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
+Software engineer. I build client software: browsers, desktop and web apps, developer tools, and lately AI coding agents. This page is the code; the longer stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
 
 **Now:** Software Engineer at [Abacus.AI](https://abacus.ai) · **Before:** Founding Engineer at Portal, Chromium engineer at Santa Browser
 
