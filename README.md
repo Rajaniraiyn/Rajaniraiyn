@@ -5,31 +5,27 @@
 
 ### Hey, I'm Raj <img src="./assets/wave.gif" alt="Animated victory-sign hand" width="40" align="middle">
 
-**Engineer and generalist builder of software & intelligent systems.**
-
-I design and build software, learning the languages and technologies each problem needs.
-
-![Product engineering](https://img.shields.io/badge/Product_engineering-272b30?style=flat-square) ![Design and interaction](https://img.shields.io/badge/Design_%26_interaction-272b30?style=flat-square) ![Systems engineering](https://img.shields.io/badge/Systems_engineering-272b30?style=flat-square) ![Open source](https://img.shields.io/badge/Open_source-b9472c?style=flat-square)
-
-- **Products** · Web, desktop, mobile, CLI, browsers, and developer tools.
-- **Craft** · Interaction engineering, product design, design systems, and accessibility.
-- **Systems** · Backend, infrastructure, native & embedded systems, search, AI/ML, Web3, and automation.
-
-### Product work
-
-- **Abacus.AI** · Editor, agent CLI, VS Code extension, and desktop app, with shared agent workflows and custom rendering.
-- **Portal** · Founding engineer. AI browser, UX & design system, native integrations, inference SDK, and data infrastructure.
-- **Santa Browser** · Chromium, privacy & ad blocking, new-tab experience, extensions, and cross-platform UI.
+I like working on the parts of software most people never see, like browsers, runtimes, compilers and dev tools, and then making the part they do see feel fast and right. I pick up whatever language the problem needs.
 
 ### Open source & experiments
 
-- [CefSwift](https://github.com/Rajaniraiyn/CefSwift) embeds Chromium in SwiftUI. [UnFFI](https://github.com/Rajaniraiyn/unffi) connects JS runtimes to native libraries.
-- [react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals) provides concurrency-safe React state. [svelte-sound](https://github.com/Rajaniraiyn/svelte-sound) adds sound to Svelte apps. [windows11](https://github.com/Rajaniraiyn/windows11) recreates a desktop in the browser.
-- [jzon-rs](https://github.com/Rajaniraiyn/jzon-rs) generates typed JSON parsers and serializers for Rust at compile time. [Actuate](https://github.com/Rajaniraiyn/actuate) automates native apps through Rust, TypeScript, Python, or a CLI.
+- [CefSwift](https://github.com/Rajaniraiyn/CefSwift) · Chromium browsers in Swift and SwiftUI, on prebuilt CEF
+- [jzon-rs](https://github.com/Rajaniraiyn/jzon-rs) · fast, typed JSON for Rust, generated at compile time
+- [unffi](https://github.com/Rajaniraiyn/unffi) · one FFI layer for Bun, Deno and Node
+- [react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals) · Alien Signals for React, safe under concurrent rendering
+- [caffeinate](https://github.com/Rajaniraiyn/caffeinate) · keep a machine awake, as a CLI or a Rust library
+- [Actuate](https://github.com/Rajaniraiyn/actuate) · drive native apps from Rust, TypeScript, Python or a CLI
+
+Older but still loved: [svelte-sound](https://github.com/Rajaniraiyn/svelte-sound) · [windows11](https://github.com/Rajaniraiyn/windows11)
 
 **Currently tinkering:** terminal interfaces · cross-device computing · [a JS/TS compiler](https://github.com/Rajaniraiyn/tsllvm) · [Rust type-safety experiments](https://github.com/Rajaniraiyn/gdp-rs) · [coding-agent workflows](https://github.com/Rajaniraiyn/rstack)
 
-**Upstream contributions:** [nsh](https://github.com/longbridge/nsh/pulls?q=is%3Apr+author%3ARajaniraiyn+is%3Amerged) · macOS, Windows and Linux platform work; [assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/597) · live responses & conversation controls; [Agent Squad](https://github.com/2FastLabs/agent-squad/pull/111) · conversation storage; [boltffi](https://github.com/boltffi/boltffi/pull/249) · native Java integration.
+**Upstream**
+
+- [nsh](https://github.com/longbridge/nsh/pulls?q=is%3Apr+author%3ARajaniraiyn+is%3Amerged) · macOS, Windows and Linux platform work
+- [assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/597) · live responses and conversation controls
+- [Agent Squad](https://github.com/2FastLabs/agent-squad/pull/111) · conversation storage
+- [boltffi](https://github.com/boltffi/boltffi/pull/249) · native Java integration
 
 ### My toolbox
 
@@ -87,7 +83,7 @@ I design and build software, learning the languages and technologies each proble
 
 ---
 
-**Get in touch for product work or open-source collaboration.**
+**Want to talk about any of this?**
 
 [![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
 
