@@ -5,47 +5,71 @@
 
 ### Hey, I'm Raj <img src="./assets/wave.gif" alt="Waving hand" width="34" align="middle">
 
-**Rajaniraiyn Rajagiri**. I build the systems and interaction layer underneath client software: **native Chromium & VS Code forks**, **cross-OS desktop & CLI toolchains**, **JS/TS compilers & native runtimes**, **reactive UI**, and **AI agent harnesses**.
+I build client software from the OS up: Chromium and VS Code forks, desktop apps and CLIs, compilers and native runtimes, and the AI agents that run inside them. Mostly Rust and TypeScript, with a soft spot for interaction design.
 
-- **Browsers, Editors & OS Integration** · Native Chromium C++ & Mojo IPC, VS Code editor forks, prebuilt CEF in SwiftUI, custom Electron/Tauri shells, and differential updaters across macOS, Windows, and Linux.
-- **Runtimes, Compilers & Performance** · Rust zero-copy SIMD parsers, JS/TS-to-native AOT compilation (OXC + MLIR + LLVM), cross-runtime `dlopen` FFI across Bun, Deno, and Node.js.
-- **Interaction & Agent Systems** · Flicker-free split-buffer terminal renderers, tear-free React/Solid signals, AST multi-shell sandboxing, and multi-surface coding-agent runtimes.
+**Now:** Software Engineer at [Abacus.AI](https://abacus.ai) · **Before:** Founding Engineer at Portal, Chromium engineer at Santa Browser
 
-### Product engineering
+### Work
 
-- **Abacus.AI** *(Software Engineer, Mar 2026 to Present)* · Shared Rust + TypeScript coding-agent runtime across the CLI, VS Code fork (CodeLLM), VS Code extension, and desktop app. Cut cost per task by **~50%**, helped reach **#1 on Terminal-Bench 2**, built a split-buffer TUI (**8.1x** faster first paint, `2,013 → 247 ms`), shrank desktop `app.asar` **5.6x** (`397 → 71 MB`), cut macOS ARM64 differential updates **88%** (`726 → 84 MB`), and led the AG-UI renderer rewrite + web split in [`abacusai/abacusai-bot`](https://github.com/abacusai/abacusai-bot/pull/110).
-- **Portal** *(Founding Engineer, Dec 2023 to Mar 2026)* · Authored >60% of commits (`5,492+`) across the custom Chromium/Electron AI browser, 5-package HTTP inference SDK, CDP cross-iframe accessibility engine, Objective-C++ macOS trackpad gestures, Chrome extensions, and zero-downtime migration of `15,150` active accounts to PostgreSQL + `pgvector`.
-- **Santa Browser** *(Software Developer, Jan 2022 to Dec 2023)* · Worked directly in the native Chromium C++ tree across Windows and Android: custom Mojo IPC (**13%** faster New Tab Page), filter-list ad blocking, Windows mini-installer WebUI, and Playwright regression suites.
+**Abacus.AI** · Software Engineer · Mar 2026 to now
+
+- Shared Rust + TypeScript coding-agent runtime behind the CLI, VS Code fork (CodeLLM), VS Code extension, and desktop app
+- **~50%** lower cost per task on CodeLLM, **#1** on Terminal-Bench 2, internal evals grown from 11 to 27 tasks
+- Split-buffer terminal renderer: **8.1x** faster first paint (`2,013 → 247 ms`), p95 keystroke-to-frame `4.76 → 1.10 ms`
+- Desktop releases: **5.6x** smaller `app.asar` (`397 → 71 MB`), **88%** smaller macOS ARM64 update (`726 → 84 MB` on the tested pair), and an AG-UI renderer rewrite of the open-source [abacusai-bot](https://github.com/abacusai/abacusai-bot/pulls?q=is%3Apr+author%3ARajaniraiyn+is%3Amerged) (167 merged PRs)
+
+**Portal** · Founding Engineer · Dec 2023 to Mar 2026
+
+- **5,492+** commits, over 60% of core repo history, across the browser, SDK, agent backend, and search
+- Chromium/Electron AI browser: Objective-C++ trackpad gestures, Chrome extensions, CDP browser agent with cross-iframe accessibility trees
+- 5-package multi-provider inference SDK, and a zero-downtime move of **15,150** active accounts to Postgres + `pgvector`
+
+**Santa Browser** · Project Intern, then Software Developer · Jan 2022 to Dec 2023
+
+- Chromium C++ on Windows and Android: custom Mojo IPC for a **13%** faster New Tab Page, filter-list ad blocking
+- Windows mini-installer WebUI and Playwright end-to-end suites
 
 ### Shipped open source
 
-- **[CefSwift](https://github.com/Rajaniraiyn/CefSwift)** · Native macOS Chromium browsers in Swift 6 & SwiftUI on official prebuilt CEF: Chrome tabs, Web Store extensions, profiles, sandboxed VideoToolbox H.264/HEVC decoding, and lower 16-tab RSS/idle CPU than Chrome without building Chromium.
-- **[jzon-rs](https://github.com/Rajaniraiyn/jzon-rs)** · Compile-time monomorphized zero-copy JSON for Rust with single-instruction `u64` field dispatch, hand-written `aarch64` NEON & `x86_64` AVX2 SIMD (**57.7 GiB/s** peak serialize, up to **3.9x** `serde_json`), and a one-line `[patch.crates-io]` drop-in.
-- **[unffi](https://github.com/Rajaniraiyn/unffi)** · Zero-branch cross-runtime FFI over `bun:ffi`, `Deno.dlopen`, and `node:ffi` (`koffi` fallback) with `using` disposables and a Vite `unplugin` C-header binding generator.
-- **[react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals)** · Concurrency-safe React 19 hooks over Alien Signals, verified against React Compiler in CI with commit-gated SSR effect scopes.
-- **[caffeinate](https://github.com/Rajaniraiyn/caffeinate)** · Cross-OS power-inhibition CLI in Rust shipping 14 release artifacts per tag (Windows MSI/portable, Linux DEB/RPM/musl/glibc, macOS `objc2`).
-- **[svelte-sound](https://github.com/Rajaniraiyn/svelte-sound)** & **[ai-sdk-solid](https://github.com/Rajaniraiyn/ai-sdk-solid)** · Declarative DOM audio interactions for Svelte 5 (`20K+` npm downloads) and fine-grained SolidJS streaming bindings for the AI SDK.
-- **Earlier builds (2021 to 2023)** · **[windows11](https://github.com/Rajaniraiyn/windows11)** (`109★`, vanilla HTML/CSS/JS desktop recreation) · **[awesome-electron-browsers](https://github.com/Rajaniraiyn/awesome-electron-browsers)** (`98★`) · **[Continuum Design System](https://cds-design.github.io)**.
+| Project | What it is | Proof |
+| :-- | :-- | :-- |
+| [**CefSwift**](https://github.com/Rajaniraiyn/CefSwift) | Chromium browsers in Swift 6 and SwiftUI on prebuilt CEF | 16 tabs on M2: 842 MiB vs Chrome's 1,096 MiB |
+| [**jzon-rs**](https://github.com/Rajaniraiyn/jzon-rs) | Zero-copy Rust JSON with hand-written NEON and AVX2 kernels | 57.7 GiB/s serialize, up to 3.9x `serde_json`, 122★ |
+| [**unffi**](https://github.com/Rajaniraiyn/unffi) | One FFI schema for Bun, Deno, and Node | C-header codegen via `unplugin` |
+| [**react-alien-signals**](https://github.com/Rajaniraiyn/react-alien-signals) | Tear-free React 19 hooks for Alien Signals | Checked against React Compiler in CI, 71★ |
+| [**caffeinate**](https://github.com/Rajaniraiyn/caffeinate) | Keep-awake CLI for Windows, Linux, and macOS in Rust | 14 release artifacts per tag (MSI, DEB, RPM, musl) |
+| [**svelte-sound**](https://github.com/Rajaniraiyn/svelte-sound) | Sound effects for Svelte 5 UI | 20K+ npm downloads |
+| [**ai-sdk-solid**](https://github.com/Rajaniraiyn/ai-sdk-solid) | SolidJS bindings for the Vercel AI SDK | Streams straight into signals |
 
-### Systems lab & architecture explorations
+Older: [windows11](https://github.com/Rajaniraiyn/windows11) (109★) · [awesome-electron-browsers](https://github.com/Rajaniraiyn/awesome-electron-browsers) (98★) · [Continuum Design System](https://cds-design.github.io)
 
-*Bounded research sprints and architecture prototypes, documented for their design trade-offs and measurements rather than maintained as general-purpose packages:*
+### Systems lab
 
-- **[tsllvm](https://github.com/Rajaniraiyn/tsllvm)** · 750+-commit JS/TS-to-native AOT compiler on OXC, MLIR, and LLVM with zero interpreter fallback (continuing [`@rajlang`](https://github.com/rajlang) from 2021).
-- **[koi](https://github.com/Rajaniraiyn/koi)** · Six-OS (`macOS`, `Windows`, `Linux`, `iOS`, `Android`, `Web`) agent client exploration on `nsh`, unifying ACP, Claude, and Codex protocols (`DESIGN.md`).
-- **[arut-land/a](https://github.com/arut-land/a)** & **[one](https://github.com/arut-land/one)** · 33-crate, zero-`tokio` per-user Rust agent daemon (`<10 MiB` idle RSS target, 20 extension crates, 72 allocator/indexing perf notes) paired with native SwiftUI, Compose, and Linux surfaces.
-- **[actuate](https://github.com/Rajaniraiyn/actuate)** & **[gdp-rs](https://github.com/Rajaniraiyn/gdp-rs)** · Cross-OS native UI automation for agents in Rust, and `no_std` *Ghosts of Departed Proofs* compile-time invariants.
+Experiments kept for their design notes and measurements, not maintained as packages.
 
-### Upstream contributions
+| Project | Idea |
+| :-- | :-- |
+| [**tsllvm**](https://github.com/Rajaniraiyn/tsllvm) | JS/TS to native AOT on OXC, MLIR, and LLVM. No interpreter fallback, 750+ commits |
+| [**koi**](https://github.com/Rajaniraiyn/koi) | Agent client on `nsh` for six OSes, speaking ACP, Claude, and Codex protocols |
+| [**arut-land/a**](https://github.com/arut-land/a) · [**one**](https://github.com/arut-land/one) | Per-user Rust agent daemon without `tokio`: 33 crates, under 10 MiB idle RSS |
+| [**actuate**](https://github.com/Rajaniraiyn/actuate) · [**gdp-rs**](https://github.com/Rajaniraiyn/gdp-rs) | Native UI automation for agents, and `no_std` compile-time proofs |
 
-- **[longbridge/nsh](https://github.com/longbridge/nsh/commits/main/?author=Rajaniraiyn)** · **46 merged PRs & 100+ issues filed** (`v0.10.0` contributor) across macOS, Windows, Linux, Android, headless testing, keymaps, diff view, terminal, and core: macOS trackpad haptics (`NSHapticFeedbackManager`, `#5463`) & SF Symbols (`#5466`), Windows hosted-HWND focus/clipping/drag capture (`#6604` to `#6606`) & PerMonitorV2 manifests (`#5449`), Linux GTK overlay framing & keypad navigation (`#6711`, `#6697`), Android pointer click audio (`#5450`), `moveToTrash` (`#5442`), `DiffView` stats (`#5441`, `#5443`), and `element::to_json` (`#5418`).
-- **Desktop, Web & Routing** · **[tauri-apps/tauri](https://github.com/tauri-apps/tauri/pull/9890)** (`const fn` dev-mode API) · **[TanStack/router](https://github.com/tanstack/router/issues/7906)** (`ViewTransition` promise rejection handling) · **[Zutron](https://github.com/goosewobbler/zutron/pull/67)** (Electron `WebContentsView` state sync).
-- **Agent Runtimes & Rust FFI/Async** · **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/597)** (5 merged PRs: local streaming, thread import/export, reset) · **[Agent Squad](https://github.com/2FastLabs/agent-squad/pull/111)** (5 merged PRs: `libsql`/SQLite conversation storage & classifiers) · **[boltffi](https://github.com/boltffi/boltffi/pull/249)** (Android JNI sync-callback load-crash fix) · **[smol-rs/polling](https://github.com/smol-rs/polling/pull/272)** (Windows IOCP `SeqCst` wakeup race).
+### Upstream
 
-### Core stack
+79 merged PRs in other people's repos. The ones that matter:
 
-- **Languages** · Rust · TypeScript · JavaScript (ESNext) · C / C++ / Objective-C++ · Swift · Python · Go
-- **Client, Browser & UI** · Chromium / CEF · VS Code Forks · Electron · Tauri · `nsh` · SwiftUI · React 19 · SolidJS · Svelte 5 · Tailwind CSS · Custom TUI Renderers
-- **Compilers, Tooling & Infra** · OXC · LLVM / MLIR · Vite / Rolldown · Bun · Node.js · Cloudflare Workers (R2 / DO / D1) · PostgreSQL / `pgvector` · SQLite · Linux / Windows / macOS APIs
+| Repo | Merged | Highlights |
+| :-- | :-: | :-- |
+| [**longbridge/nsh**](https://github.com/longbridge/nsh/commits/main/?author=Rajaniraiyn) | 46 | macOS haptics and SF Symbols, Windows HWND focus and PerMonitorV2, Linux GTK, Android audio. 100+ issues filed |
+| [**assistant-ui**](https://github.com/assistant-ui/assistant-ui/pulls?q=is%3Apr+author%3ARajaniraiyn+is%3Amerged) | 5 | Local runtime streaming, thread import/export, reset |
+| [**Agent Squad**](https://github.com/2FastLabs/agent-squad/pulls?q=is%3Apr+author%3ARajaniraiyn+is%3Amerged) | 5 | SQLite/libsql conversation storage, OpenAI classifier |
+| [**Tauri**](https://github.com/tauri-apps/tauri/pull/9890) · [**Zutron**](https://github.com/goosewobbler/zutron/pull/67) · [**BoltFFI**](https://github.com/boltffi/boltffi/pull/249) | 3 | `const fn` dev API, Electron `WebContentsView` sync, Android JNI crash fix |
 
-[![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-272b30?style=flat-square)](https://www.linkedin.com/in/rajaniraiyn/) [![X](https://img.shields.io/badge/X-272b30?style=flat-square)](https://x.com/rajaniraiyn) [![DEV](https://img.shields.io/badge/DEV-272b30?style=flat-square)](https://dev.to/rajaniraiyn) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
+Still open: a Windows IOCP wakeup race fix in [smol-rs/polling#272](https://github.com/smol-rs/polling/pull/272), and a `ViewTransition` bug report in [TanStack/router#7906](https://github.com/TanStack/router/issues/7906).
+
+### Stack
+
+**Daily:** Rust · TypeScript · React · Bun · Vite · Electron · Chromium/CEF<br>
+**Often:** C++ / Objective-C++ · Swift · SolidJS · Svelte · Tauri · `nsh` · LLVM/MLIR · OXC · Postgres · SQLite · Cloudflare Workers
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-272b30?style=flat-square)](https://www.linkedin.com/in/rajaniraiyn/) [![X](https://img.shields.io/badge/X-272b30?style=flat-square)](https://x.com/rajaniraiyn) [![DEV](https://img.shields.io/badge/DEV-272b30?style=flat-square)](https://dev.to/rajaniraiyn) [![Say hello](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
