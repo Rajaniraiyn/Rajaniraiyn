@@ -1,100 +1,51 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/workbench-dark.svg">
-  <img src="./assets/workbench-light.svg" width="960" alt="Curiosity, shipped. An imaginary workbench connecting a browser, a terminal, a cursor, and the machinery underneath.">
+  <img src="./assets/workbench-light.svg" width="960" alt="An engineering workbench connecting a browser engine, a terminal renderer, a compiler pipeline, and native OS boundaries.">
 </picture>
 
-### Hey, I'm Raj <img src="./assets/wave.gif" alt="Animated victory-sign hand" width="40" align="middle">
+### Hey, I'm Raj <img src="./assets/wave.gif" alt="Waving hand" width="34" align="middle">
 
-**Engineer and generalist builder of software & intelligent systems.**
+**Rajaniraiyn Rajagiri**. I build the systems and interaction layer underneath client software: **native Chromium & VS Code forks**, **cross-OS desktop & CLI toolchains**, **JS/TS compilers & native runtimes**, **reactive UI**, and **AI agent harnesses**.
 
-I design and build software, learning the languages and technologies each problem needs.
+- **Browsers, Editors & OS Integration** · Native Chromium C++ & Mojo IPC, VS Code editor forks, prebuilt CEF in SwiftUI, custom Electron/Tauri shells, and differential updaters across macOS, Windows, and Linux.
+- **Runtimes, Compilers & Performance** · Rust zero-copy SIMD parsers, JS/TS-to-native AOT compilation (OXC + MLIR + LLVM), cross-runtime `dlopen` FFI across Bun, Deno, and Node.js.
+- **Interaction & Agent Systems** · Flicker-free split-buffer terminal renderers, tear-free React/Solid signals, AST multi-shell sandboxing, and multi-surface coding-agent runtimes.
 
-![Product engineering](https://img.shields.io/badge/Product_engineering-272b30?style=flat-square) ![Design and interaction](https://img.shields.io/badge/Design_%26_interaction-272b30?style=flat-square) ![Systems engineering](https://img.shields.io/badge/Systems_engineering-272b30?style=flat-square) ![Open source](https://img.shields.io/badge/Open_source-b9472c?style=flat-square)
+### Product engineering
 
-- **Products** · Web, desktop, mobile, CLI, browsers, and developer tools.
-- **Craft** · Interaction engineering, product design, design systems, and accessibility.
-- **Systems** · Backend, infrastructure, native & embedded systems, search, AI/ML, Web3, and automation.
+- **Abacus.AI** *(Software Engineer, Mar 2026 to Present)* · Shared Rust + TypeScript coding-agent runtime across the CLI, VS Code fork (CodeLLM), VS Code extension, and desktop app. Cut cost per task by **~50%**, helped reach **#1 on Terminal-Bench 2**, built a split-buffer TUI (**8.1x** faster first paint, `2,013 → 247 ms`), shrank desktop `app.asar` **5.6x** (`397 → 71 MB`), cut macOS ARM64 differential updates **88%** (`726 → 84 MB`), and led the AG-UI renderer rewrite + web split in [`abacusai/abacusai-bot`](https://github.com/abacusai/abacusai-bot/pull/110).
+- **Portal** *(Founding Engineer, Dec 2023 to Mar 2026)* · Authored >60% of commits (`5,492+`) across the custom Chromium/Electron AI browser, 5-package HTTP inference SDK, CDP cross-iframe accessibility engine, Objective-C++ macOS trackpad gestures, Chrome extensions, and zero-downtime migration of `15,150` active accounts to PostgreSQL + `pgvector`.
+- **Santa Browser** *(Software Developer, Jan 2022 to Dec 2023)* · Worked directly in the native Chromium C++ tree across Windows and Android: custom Mojo IPC (**13%** faster New Tab Page), filter-list ad blocking, Windows mini-installer WebUI, and Playwright regression suites.
 
-### Product work
+### Shipped open source
 
-- **Abacus.AI** · Editor, agent CLI, VS Code extension, and desktop app, with shared agent workflows and custom rendering.
-- **Portal** · Founding engineer. AI browser, UX & design system, native integrations, inference SDK, and data infrastructure.
-- **Santa Browser** · Chromium, privacy & ad blocking, new-tab experience, extensions, and cross-platform UI.
+- **[CefSwift](https://github.com/Rajaniraiyn/CefSwift)** · Native macOS Chromium browsers in Swift 6 & SwiftUI on official prebuilt CEF: Chrome tabs, Web Store extensions, profiles, sandboxed VideoToolbox H.264/HEVC decoding, and lower 16-tab RSS/idle CPU than Chrome without building Chromium.
+- **[jzon-rs](https://github.com/Rajaniraiyn/jzon-rs)** · Compile-time monomorphized zero-copy JSON for Rust with single-instruction `u64` field dispatch, hand-written `aarch64` NEON & `x86_64` AVX2 SIMD (**57.7 GiB/s** peak serialize, up to **3.9x** `serde_json`), and a one-line `[patch.crates-io]` drop-in.
+- **[unffi](https://github.com/Rajaniraiyn/unffi)** · Zero-branch cross-runtime FFI over `bun:ffi`, `Deno.dlopen`, and `node:ffi` (`koffi` fallback) with `using` disposables and a Vite `unplugin` C-header binding generator.
+- **[react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals)** · Concurrency-safe React 19 hooks over Alien Signals, verified against React Compiler in CI with commit-gated SSR effect scopes.
+- **[caffeinate](https://github.com/Rajaniraiyn/caffeinate)** · Cross-OS power-inhibition CLI in Rust shipping 14 release artifacts per tag (Windows MSI/portable, Linux DEB/RPM/musl/glibc, macOS `objc2`).
+- **[svelte-sound](https://github.com/Rajaniraiyn/svelte-sound)** & **[ai-sdk-solid](https://github.com/Rajaniraiyn/ai-sdk-solid)** · Declarative DOM audio interactions for Svelte 5 (`20K+` npm downloads) and fine-grained SolidJS streaming bindings for the AI SDK.
+- **Earlier builds (2021 to 2023)** · **[windows11](https://github.com/Rajaniraiyn/windows11)** (`109★`, vanilla HTML/CSS/JS desktop recreation) · **[awesome-electron-browsers](https://github.com/Rajaniraiyn/awesome-electron-browsers)** (`98★`) · **[Continuum Design System](https://cds-design.github.io)**.
 
-### Open source & experiments
+### Systems lab & architecture explorations
 
-- [CefSwift](https://github.com/Rajaniraiyn/CefSwift) embeds Chromium in SwiftUI. [UnFFI](https://github.com/Rajaniraiyn/unffi) connects JS runtimes to native libraries.
-- [react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals) provides concurrency-safe React state. [svelte-sound](https://github.com/Rajaniraiyn/svelte-sound) adds sound to Svelte apps. [windows11](https://github.com/Rajaniraiyn/windows11) recreates a desktop in the browser.
-- [jzon-rs](https://github.com/Rajaniraiyn/jzon-rs) generates typed JSON parsers and serializers for Rust at compile time. [Actuate](https://github.com/Rajaniraiyn/actuate) automates native apps through Rust, TypeScript, Python, or a CLI.
+*Bounded research sprints and architecture prototypes, documented for their design trade-offs and measurements rather than maintained as general-purpose packages:*
 
-**Currently tinkering:** terminal interfaces · cross-device computing · [a JS/TS compiler](https://github.com/Rajaniraiyn/tsllvm) · [Rust type-safety experiments](https://github.com/Rajaniraiyn/gdp-rs) · [coding-agent workflows](https://github.com/Rajaniraiyn/rstack)
+- **[tsllvm](https://github.com/Rajaniraiyn/tsllvm)** · 750+-commit JS/TS-to-native AOT compiler on OXC, MLIR, and LLVM with zero interpreter fallback (continuing [`@rajlang`](https://github.com/rajlang) from 2021).
+- **[koi](https://github.com/Rajaniraiyn/koi)** · Six-OS (`macOS`, `Windows`, `Linux`, `iOS`, `Android`, `Web`) agent client exploration on `nsh`, unifying ACP, Claude, and Codex protocols (`DESIGN.md`).
+- **[arut-land/a](https://github.com/arut-land/a)** & **[one](https://github.com/arut-land/one)** · 33-crate, zero-`tokio` per-user Rust agent daemon (`<10 MiB` idle RSS target, 20 extension crates, 72 allocator/indexing perf notes) paired with native SwiftUI, Compose, and Linux surfaces.
+- **[actuate](https://github.com/Rajaniraiyn/actuate)** & **[gdp-rs](https://github.com/Rajaniraiyn/gdp-rs)** · Cross-OS native UI automation for agents in Rust, and `no_std` *Ghosts of Departed Proofs* compile-time invariants.
 
-**Upstream contributions:** [assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/597) · live responses & conversation controls; [Agent Squad](https://github.com/2FastLabs/agent-squad/pull/111) · conversation storage; [boltffi](https://github.com/boltffi/boltffi/pull/249) · native Java integration.
+### Upstream contributions
 
-### My toolbox
+- **[longbridge/nsh](https://github.com/longbridge/nsh/commits/main/?author=Rajaniraiyn)** · **46 merged PRs & 100+ issues filed** (`v0.10.0` contributor) across macOS, Windows, Linux, Android, headless testing, keymaps, diff view, terminal, and core: macOS trackpad haptics (`NSHapticFeedbackManager`, `#5463`) & SF Symbols (`#5466`), Windows hosted-HWND focus/clipping/drag capture (`#6604` to `#6606`) & PerMonitorV2 manifests (`#5449`), Linux GTK overlay framing & keypad navigation (`#6711`, `#6697`), Android pointer click audio (`#5450`), `moveToTrash` (`#5442`), `DiffView` stats (`#5441`, `#5443`), and `element::to_json` (`#5418`).
+- **Desktop, Web & Routing** · **[tauri-apps/tauri](https://github.com/tauri-apps/tauri/pull/9890)** (`const fn` dev-mode API) · **[TanStack/router](https://github.com/tanstack/router/issues/7906)** (`ViewTransition` promise rejection handling) · **[Zutron](https://github.com/goosewobbler/zutron/pull/67)** (Electron `WebContentsView` state sync).
+- **Agent Runtimes & Rust FFI/Async** · **[assistant-ui](https://github.com/assistant-ui/assistant-ui/pull/597)** (5 merged PRs: local streaming, thread import/export, reset) · **[Agent Squad](https://github.com/2FastLabs/agent-squad/pull/111)** (5 merged PRs: `libsql`/SQLite conversation storage & classifiers) · **[boltffi](https://github.com/boltffi/boltffi/pull/249)** (Android JNI sync-callback load-crash fix) · **[smol-rs/polling](https://github.com/smol-rs/polling/pull/272)** (Windows IOCP `SeqCst` wakeup race).
 
-**Languages**
+### Core stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-272b30?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-272b30?style=flat-square&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-272b30?style=flat-square&logo=python&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-272b30?style=flat-square&logo=rust&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-272b30?style=flat-square&logo=swift&logoColor=white) ![C](https://img.shields.io/badge/C-272b30?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-272b30?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-272b30?style=flat-square) ![Go](https://img.shields.io/badge/Go-272b30?style=flat-square&logo=go&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-272b30?style=flat-square&logo=dart&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-272b30?style=flat-square&logo=kotlin&logoColor=white) ![Lua](https://img.shields.io/badge/Lua-272b30?style=flat-square&logo=lua&logoColor=white) ![Ruby](https://img.shields.io/badge/Ruby-272b30?style=flat-square&logo=ruby&logoColor=white) ![Solidity](https://img.shields.io/badge/Solidity-272b30?style=flat-square&logo=solidity&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-272b30?style=flat-square&logo=gnubash&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-272b30?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-272b30?style=flat-square&logo=css&logoColor=white)
+- **Languages** · Rust · TypeScript · JavaScript (ESNext) · C / C++ / Objective-C++ · Swift · Python · Go
+- **Client, Browser & UI** · Chromium / CEF · VS Code Forks · Electron · Tauri · `nsh` · SwiftUI · React 19 · SolidJS · Svelte 5 · Tailwind CSS · Custom TUI Renderers
+- **Compilers, Tooling & Infra** · OXC · LLVM / MLIR · Vite / Rolldown · Bun · Node.js · Cloudflare Workers (R2 / DO / D1) · PostgreSQL / `pgvector` · SQLite · Linux / Windows / macOS APIs
 
-- **Web & interaction** · React, Solid, Svelte, Next.js, Astro, shadcn/ui, Base UI, Tailwind CSS, Motion, and Three.js.
-- **Routing, state & validation** · TanStack Router & Store, React Router, Alien Signals, Zustand, Jotai, and Zod.
-- **Desktop & mobile** · Electron, Tauri, Flutter, SwiftUI, Chromium/CEF, Wails, and WebAssembly.
-- **Build tools & compilers** · Vite, Rolldown, Rollup, tsdown, OXC, LLVM, Babel, Webpack, CMake, and Gradle.
-- **Backend & data** · Node.js, Bun, Express, Redis, SQLite, PostgreSQL, Supabase, and Firebase.
-- **Infrastructure & quality** · Docker, Linux, Cloudflare Workers, Vercel, Netlify, GitHub Actions, Playwright, Testing Library, ESLint, and Sentry.
-- **Design & workflow** · Figma, Inkscape, GIMP, Blender, VS Code, Git, npm, and Yarn.
-
-<details>
-<summary>More from the toolbox</summary>
-
-**UI & styling** · Ant Design, Bootstrap, Chakra UI, MUI, jQuery, Sass, Less, styled-components, Lucide, class-variance-authority, and tailwind-merge.
-
-**Rendering & testing** · React Compiler, Lenis, canvas-confetti, Happy DOM, and TypeDoc.
-
-**Other tools** · Gulp, Heroku, Jira, TensorFlow, Markdown, and Regex.
-
-</details>
-
-### GitHub, at a glance
-
-<div align="center">
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats-eight.vercel.app/?user=Rajaniraiyn&amp;theme=github-dark&amp;hide_border=true&amp;disable_animations=true&amp;background=191E25&amp;stroke=343B45&amp;ring=ED9069&amp;fire=ED9069&amp;currStreakLabel=E8DFCE&amp;sideLabels=E8DFCE&amp;currStreakNum=E8DFCE&amp;sideNums=E8DFCE&amp;dates=ADA89F">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=Rajaniraiyn&amp;theme=default&amp;hide_border=true&amp;disable_animations=true&amp;background=F6F1E7&amp;stroke=DED7CA&amp;ring=B9472C&amp;fire=B9472C&amp;currStreakLabel=272B30&amp;sideLabels=272B30&amp;currStreakNum=272B30&amp;sideNums=272B30&amp;dates=6B675F" width="420" align="top" alt="Public GitHub contributions, current streak, and longest streak">
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.dev/api/langs?username=Rajaniraiyn&amp;layout=compact&amp;max_langs=8&amp;hide_border=true&amp;border_radius=4&amp;bg=191e25&amp;text=e8dfce&amp;title_color=ed9069&amp;custom_title=Repository%20languages">
-  <img src="https://ghstats.dev/api/langs?username=Rajaniraiyn&amp;layout=compact&amp;max_langs=8&amp;hide_border=true&amp;border_radius=4&amp;theme=light&amp;bg=f6f1e7&amp;text=272b30&amp;title_color=b9472c&amp;custom_title=Repository%20languages" width="420" align="top" alt="Eight most-used languages across public repositories">
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=Rajaniraiyn&amp;title=Stars%2CPullRequest%2CCommits%2CRepositories%2CMultiLanguage%2CLongTimeUser&amp;column=3&amp;row=2&amp;theme=alduin&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10">
-  <img src="https://github-trophies.vercel.app/?username=Rajaniraiyn&amp;title=Stars%2CPullRequest%2CCommits%2CRepositories%2CMultiLanguage%2CLongTimeUser&amp;column=3&amp;row=2&amp;theme=oldie&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10" width="420" alt="Six GitHub trophies for commits, stars, pull requests, repositories, languages, and account longevity">
-</picture>
-</p>
-
-</div>
-
-<sub>GitHub activity and public-repository languages.</sub>
-
----
-
-**Get in touch for product work or open-source collaboration.**
-
-[![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
-
-**Elsewhere**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-272b30?style=flat-square)](https://www.linkedin.com/in/rajaniraiyn/) [![X](https://img.shields.io/badge/X-272b30?style=flat-square)](https://x.com/rajaniraiyn) [![Instagram](https://img.shields.io/badge/Instagram-272b30?style=flat-square)](https://www.instagram.com/rajaniraiyn/) [![CodePen](https://img.shields.io/badge/CodePen-272b30?style=flat-square)](https://dub.sh/raja-codepen) [![YouTube](https://img.shields.io/badge/YouTube-272b30?style=flat-square)](https://www.youtube.com/@rajaniraiyn) [![DEV](https://img.shields.io/badge/DEV-272b30?style=flat-square)](https://dev.to/rajaniraiyn)
-
-<p align="right">
-  <img src="https://komarev.com/ghpvc/?username=Rajaniraiyn&amp;label=Profile%20views&amp;color=b9472c&amp;style=flat-square" alt="Profile view counter">
-</p>
+[![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-272b30?style=flat-square)](https://www.linkedin.com/in/rajaniraiyn/) [![X](https://img.shields.io/badge/X-272b30?style=flat-square)](https://x.com/rajaniraiyn) [![DEV](https://img.shields.io/badge/DEV-272b30?style=flat-square)](https://dev.to/rajaniraiyn) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
