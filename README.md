@@ -5,7 +5,7 @@
 
 ### Hey, I'm Raj <img src="./assets/wave.gif" alt="Waving hand" width="34" align="middle">
 
-I build software from the engine up: browsers, runtimes, compilers, and dev tools, plus the interfaces on top. This page is the code; the stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
+I work on browsers, runtimes, compilers and dev tools, and the interfaces on top of them. The code lives here, and the longer stories are on [rajaniraiyn.dev](https://rajaniraiyn.dev).
 
 ### Work
 
