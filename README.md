@@ -9,14 +9,15 @@ I like working on the parts of software most people never see, like browsers, ru
 
 ### Open source & experiments
 
+- [svelte-sound](https://github.com/Rajaniraiyn/svelte-sound) · sound interactions for Svelte 5, 3K+ downloads a month
+- [react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals) · Alien Signals for React, safe under concurrent rendering, 3K+ downloads a month
 - [CefSwift](https://github.com/Rajaniraiyn/CefSwift) · Chromium browsers in Swift and SwiftUI, on prebuilt CEF
 - [jzon-rs](https://github.com/Rajaniraiyn/jzon-rs) · fast, typed JSON for Rust, generated at compile time
 - [unffi](https://github.com/Rajaniraiyn/unffi) · one FFI layer for Bun, Deno and Node
-- [react-alien-signals](https://github.com/Rajaniraiyn/react-alien-signals) · Alien Signals for React, safe under concurrent rendering
 - [caffeinate](https://github.com/Rajaniraiyn/caffeinate) · keep a machine awake, as a CLI or a Rust library
 - [Actuate](https://github.com/Rajaniraiyn/actuate) · drive native apps from Rust, TypeScript, Python or a CLI
 
-Older but still loved: [svelte-sound](https://github.com/Rajaniraiyn/svelte-sound) · [windows11](https://github.com/Rajaniraiyn/windows11)
+Older but still loved: [windows11](https://github.com/Rajaniraiyn/windows11)
 
 **Currently tinkering:** terminal interfaces · cross-device computing · [a JS/TS compiler](https://github.com/Rajaniraiyn/tsllvm) · [Rust type-safety experiments](https://github.com/Rajaniraiyn/gdp-rs) · [coding-agent workflows](https://github.com/Rajaniraiyn/rstack)
 
@@ -85,7 +86,7 @@ Older but still loved: [svelte-sound](https://github.com/Rajaniraiyn/svelte-soun
 
 **Want to talk about any of this?**
 
-[![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
+[![Visit the portfolio](https://img.shields.io/badge/Portfolio-272b30?style=flat-square)](https://rajaniraiyn.dev) [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-272b30?style=flat-square&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/Rajaniraiyn) [![Say hello by email](https://img.shields.io/badge/Say_hello-b9472c?style=flat-square)](mailto:rajaniraiyn@gmail.com)
 
 <p align="right">
   <img src="https://komarev.com/ghpvc/?username=Rajaniraiyn&amp;label=Profile%20views&amp;color=b9472c&amp;style=flat-square" alt="Profile view counter">
